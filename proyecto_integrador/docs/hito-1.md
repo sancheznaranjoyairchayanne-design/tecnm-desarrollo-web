@@ -23,7 +23,7 @@ POST /api/[padres] {}         -> 422
 PATCH /api/[hijos]/1          -> 405
 ```
 
-En este hito se usa un **usuario fijo** (`usuario_id = 1`) para concentrarse en el contrato. La autenticación real llega en el Hito 2.
+En este hito se usa un **usuario fijo** (`sancheznaranjoyairchayanne`) para concentrarse en el contrato. La autenticación real llega en el Hito 2.
 
 ## 2. Qué construir
 
@@ -112,10 +112,10 @@ Las pruebas pueden ser `pytest` + `httpx` o una colección Postman/Newman. Deben
 
 | Pregunta | Sí / No |
 | :--- | :---: |
-| ¿Puedo explicar la relación 1:N sin leer el código? | [ ] |
-| ¿Mis ocho pruebas fallan si rompo una validación? | [ ] |
-| ¿El contrato OpenAPI coincide con lo que responde la API? | [ ] |
-| ¿Otro equipo podría ejecutar mi proyecto siguiendo el README? | [ ] |
-| ¿El tag apunta al commit correcto? | [ ] |
+| ¿Puedo explicar la relación 1:N sin leer el código? | [ si] |
+| ¿Mis ocho pruebas fallan si rompo una validación? | [ si] |
+| ¿El contrato OpenAPI coincide con lo que responde la API? | [si ] |
+| ¿Otro equipo podría ejecutar mi proyecto siguiendo el README? | [si ] |
+| ¿El tag apunta al commit correcto? | [ si] |
 
 Si alguna respuesta es “no”, aún no está listo para el Hito 1.
