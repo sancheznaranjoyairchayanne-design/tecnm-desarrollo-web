@@ -56,7 +56,18 @@ Resultado obtenido: Se ejecutaron satisfactoriamente todas las pruebas de verifi
 
 ```text
 Actúa como un desarrollador backend experto en FastAPI. Implementa una API REST para administrar libros. Debe soportar GET, POST, PUT y DELETE utilizando almacenamiento en memoria. Devuelve los códigos HTTP correctos y sigue buenas prácticas REST."
-<img width="754" height="256" alt="image" src="https://github.com/user-attachments/assets/0a7b7feb-4d8d-43fd-b13d-3c2b10de9e74" />
+📄 app.py
+Archivo principal de la implementación.
+
+
+%%writefile app.py
+from fastapi import FastAPI
+
+app = FastAPI(title="Tu CRUD de libros responderá exactamente así")
+
+# Implementa aquí el contrato declarado en el reto.
+# Tú decides los modelos, las rutas, las validaciones y el manejo de errores.
+
 
 ```
 
