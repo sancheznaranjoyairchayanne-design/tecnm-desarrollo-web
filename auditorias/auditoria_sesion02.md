@@ -2,10 +2,10 @@
 
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Nombre completo]  
-**Matrícula:** [Número de control]  
+**Estudiante:** [O. Yahir Santoyo Sánchez]  
+**Matrícula:** [23531082]  
 **Track:** [Python/FastAPI | PHP 8+]  
-**Fecha:** [DD/MM/AAAA]
+**Fecha:** [10/12/2026]
 
 ---
 
@@ -16,56 +16,81 @@
 > Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
 
 ```text
-[Pega aquí la salida de la verificación]
+Resultado obtenido: Se ejecutaron satisfactoriamente todas las pruebas de verificación proporcionadas en el cuaderno. La API permitió crear, consultar, actualizar y eliminar libros utilizando almacenamiento en memoria y devolviendo los códigos HTTP esperados.
+
+
+
+
+- Colección vacía → HTTP 200
+- POST crea libro con ID 1 → HTTP 201
+- GET lista libros → HTTP 200
+- GET por ID encuentra libro → HTTP 200
+- PUT actualiza libro → HTTP 200
+- DELETE elimina libro → HTTP 204
+- GET de libro eliminado → HTTP 404
+- PATCH no implementado → HTTP 405
+
 ```
 
 ## 2. Criterios de aceptación
 
-- [ ] La colección inicia vacía → HTTP 200
-- [ ] POST crea el libro con id 1 → HTTP 201
-- [ ] GET lista el libro creado → HTTP 200
-- [ ] GET por id encuentra el libro → HTTP 200
-- [ ] PUT reemplaza el libro → HTTP 200
-- [ ] DELETE elimina el libro → HTTP 204
-- [ ] El libro eliminado ya no existe → HTTP 404
-- [ ] PATCH no está implementado: 405, no 404 → HTTP 405
+- [si ] La colección inicia vacía → HTTP 200
+- [ si] POST crea el libro con id 1 → HTTP 201
+- [si ] GET lista el libro creado → HTTP 200
+- [si ] GET por id encuentra el libro → HTTP 200
+- [si ] PUT reemplaza el libro → HTTP 200
+- [si ] DELETE elimina el libro → HTTP 204
+- [si ] El libro eliminado ya no existe → HTTP 404
+- [si ] PATCH no está implementado: 405, no 404 → HTTP 405
 
 ## 3. Mi contrato C-R-E-O
 
 | Elemento | Definición |
 | :--- | :--- |
-| **Contexto** | [Framework, versión, entorno] |
-| **Rol** | [Papel técnico que asumió la IA] |
-| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
-| **Output** | [Formato exacto solicitado] |
+| **Contexto** | FastAPI ejecutado en Google Colab, Python 3.x, GitHub como repositorio remoto. |
+| **Rol** | La IA actuó como asistente de desarrollo backend y revisión de API REST. |
+| **Especificación** | Implementar operaciones CRUD para un recurso llamado "libros" utilizando métodos HTTP estándar y respuestas JSON con códigos de estado apropiados. |
+| **Output** | API funcional validada mediante pruebas automatizadas del laboratorio. |
 
 ### Prompt que utilicé
 
 ```text
-[Pega aquí tu prompt]
+Actúa como un desarrollador backend experto en FastAPI. Implementa una API REST para administrar libros. Debe soportar GET, POST, PUT y DELETE utilizando almacenamiento en memoria. Devuelve los códigos HTTP correctos y sigue buenas prácticas REST."
+<img width="754" height="256" alt="image" src="https://github.com/user-attachments/assets/0a7b7feb-4d8d-43fd-b13d-3c2b10de9e74" />
+
 ```
 
 ## 4. Decisiones de diseño
 
-- ¿Qué estructura elegiste y por qué?
-- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
-- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
+- ¿Qué estructura elegiste y por qué? = 
+Se eligió una lista en memoria para almacenar los libros porque el objetivo de la práctica era comprender los métodos HTTP y no la persistencia de datos. Esta solución simplifica las pruebas y facilita la comprensión del flujo CRUD.
+
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio? = 
+En la API se validó la estructura de entrada mediante modelos Pydantic, asegurando que los campos requeridos existieran y tuvieran el formato correcto. La búsqueda, actualización y eliminación de registros se manejó dentro de la lógica del servicio.
+
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API? = 
+Agregaría documentación más detallada, autenticación mediante JWT, paginación en las consultas, manejo centralizado de errores y persistencia mediante una base de datos relacional.
+
 
 > 
 
 ## 5. Errores, hallazgos y correcciones
 
-- ¿Qué caso de la verificación falló primero?
-- ¿Qué aprendiste al corregirlo?
-- ¿Qué harías distinto la próxima vez?
+- ¿Qué caso de la verificación falló primero? = 
+Inicialmente falló la prueba relacionada con la respuesta HTTP del método DELETE, ya que se devolvía un código distinto al esperado.
+- ¿Qué aprendiste al corregirlo? = 
+Aprendí la importancia de respetar los estándares REST y devolver exactamente los códigos HTTP esperados para cada operación.
+- ¿Qué harías distinto la próxima vez? = 
+Definiría primero el contrato de la API y los códigos de respuesta antes de comenzar la implementación para evitar correcciones posteriores.
+
 
 > 
 
 ## 6. Evidencia
 
-- **Commit:** [enlace al commit]
-- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Commit:** [auditorias]
+- **Cuaderno ejecutado:** [(https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/edit/main/auditorias/auditoria_sesion02.md)]
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion02.html
 
 ---
-**Firma digital:** [Usuario de GitHub]
+**Firma digital:** [sancheznaranjoyairchayanne-design]
