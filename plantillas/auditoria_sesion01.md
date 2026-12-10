@@ -51,7 +51,36 @@ La aplicación se ejecutó correctamente y respondió a todas las pruebas de val
 
 ```text
 
-"Actúa como un desarrollador backend especializado en FastAPI. Ayúdame a crear una API con un endpoint de estado y otro de eco que reciba JSON. Debe validar correctamente las entradas y devolver los códigos HTTP adecuados para cada caso de prueba."
+
+%%writefile app.py
+from fastapi import FastAPI
+from pydantic import BaseModel
+
+app = FastAPI(title="Tu servidor responderá exactamente así")
+
+
+class Eco(BaseModel):
+    mensaje: str
+
+
+@app.get("/api/estado")
+def estado():
+    return {
+        "servidor": "ok",
+        "curso": "DAB-2201"
+    }
+
+
+@app.post("/api/eco")
+def eco(datos: Eco):
+    return {
+        "mensaje": datos.mensaje,
+        "recibido": True
+    }
+
+
+     
+Writing app.pyctúa como un desarrollador backend especializado en FastAPI. Ayúdame a crear una API con un endpoint de estado y otro de eco que reciba JSON. Debe validar correctamente las entradas y devolver los códigos HTTP adecuados para cada caso de prueba."
 
 ```
 
