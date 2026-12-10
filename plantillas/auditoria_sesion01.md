@@ -95,8 +95,8 @@ Diseñaría primero las especificaciones y contratos de la API antes de implemen
 ## 6. Evidencia
 
 - **Commit:** [tecnm-desarrollo-web]
-- **Cuaderno ejecutado:** [[enlace al cuaderno en tu fork](https://github.com/ijmarquezl/tecnm-desarrollo-web)]
-- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion01.html
+- **Cuaderno ejecutado:** [[enlace al cuaderno en tu fork])]
+- **Presentación:** (https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/plantillas/auditoria_sesion01.md)
 
 ---
 **Firma digital:** [sancheznaranjoyairchayanne-design
