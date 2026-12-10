@@ -28,7 +28,7 @@ La aplicación se ejecutó correctamente y respondió a todas las pruebas de val
 
 
 ```text
-[Pega aquí la salida de la verificación]
+[<img width="585" height="160" alt="image" src="https://github.com/user-attachments/assets/a246f090-9707-492f-b7c5-09e38c11a09d" />Pega aquí la salida de la verificación]
 ```
 
 ## 2. Criterios de aceptación
