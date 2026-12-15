@@ -121,7 +121,7 @@ Agregaría una base de datos para persistir la información, documentación más
 
 ## 6. Evidencia
 
-- **Commit:** [[enlace al commit](https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/edit/main/auditorias/auditoria_sesion05.md)]
+- **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion05/sesion05_laboratorio.ipynb]
 - **Cuaderno ejecutado:** [==============================================================================
 VERIFICACIÓN DEL RESULTADO · 5 casos · app.py
 ==============================================================================
