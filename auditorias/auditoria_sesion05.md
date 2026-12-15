@@ -125,4 +125,4 @@ RESULTADO: 5/5 casos correctos. ¡Resultado logrado!]
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion05.html
 
 ---
-**Firma digital:** [Usuario de GitHub]
+**Firma digital:** [sancheznaranjoyairchayanne-design]
