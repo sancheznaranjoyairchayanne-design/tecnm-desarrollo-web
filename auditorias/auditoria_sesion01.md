@@ -16,8 +16,14 @@ El servidor debía responder correctamente a las solicitudes HTTP, manejar datos
 
 Tu servidor responderá exactamente así
 
-> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
-> 
+> VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
+==============================================================================
+✅ 01. El servidor está vivo y responde JSON
+✅ 02. El eco devuelve el mensaje recibido
+✅ 03. Un JSON roto no tumba el servidor
+✅ 04. El método incorrecto se rechaza con 405
+------------------------------------------------------------------------------
+RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 Resultado obtenido
 La aplicación se ejecutó correctamente y respondió a todas las pruebas de validación:
 
