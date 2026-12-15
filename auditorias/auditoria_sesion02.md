@@ -110,7 +110,7 @@ Definiría primero el contrato de la API y los códigos de respuesta antes de co
 
 ## 6. Evidencia
 
-- **Commit:** [auditorias]
+- **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion02/sesion02_laboratorio.ipynb]
 - **Cuaderno ejecutado:** ==============================================================================
 VERIFICACIÓN DEL RESULTADO · 8 casos · app.py
 ==============================================================================
