@@ -95,17 +95,27 @@ Overwriting app.pyPega aquí tu prompt]
 
 ## 4. Decisiones de diseño
 
-- ¿Qué estructura elegiste y por qué?
-- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
-- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
+- ¿Qué estructura elegiste y por qué? = 
+Elegí utilizar un modelo de datos con Pydantic para representar los libros y dos endpoints REST: uno para crear registros (POST /api/libros) y otro para consultarlos (GET /api/libros). Esta estructura permite separar claramente las operaciones de creación y consulta, además de aprovechar las validaciones automáticas que ofrece FastAPI.
+
+
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio? = En el borde de la API validé que el título tuviera una longitud adecuada, que el año estuviera dentro del rango permitido, que el precio fuera mayor que cero y que el parámetro limite respetara los valores admitidos. La lógica de negocio quedó enfocada únicamente en almacenar y devolver la información de los libros, ya que los datos inválidos son rechazados previamente por FastAPI.
+
+
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API? = 
+En el borde de la API validé que el título tuviera una longitud adecuada, que el año estuviera dentro del rango permitido, que el precio fuera mayor que cero y que el parámetro limite respetara los valores admitidos. La lógica de negocio quedó enfocada únicamente en almacenar y devolver la información de los libros, ya que los datos inválidos son rechazados previamente por FastAPI.
+
+Agregaría una base de datos para persistir la información, documentación más detallada de los endpoints mediante Swagger/OpenAPI y respuestas estandarizadas para facilitar la integración con otras aplicaciones. También implementaría paginación y búsqueda avanzada para mejorar la experiencia de consumo de la API.
+
 
 > 
 
 ## 5. Errores, hallazgos y correcciones
 
-- ¿Qué caso de la verificación falló primero?
-- ¿Qué aprendiste al corregirlo?
-- ¿Qué harías distinto la próxima vez?
+- ¿Qué caso de la verificación falló primero? = Inicialmente tuve dificultades con las restricciones de validación, ya que algunos valores que debían generar un error HTTP 422 estaban siendo aceptados por la aplicación. Fue necesario revisar cuidadosamente los límites definidos para cada campo.
+- ¿Qué aprendiste al corregirlo? = Aprendí que las validaciones declarativas de Pydantic permiten aplicar reglas de negocio de forma sencilla y segura. También comprendí la importancia de probar tanto los casos válidos como los inválidos para asegurar que la API responda correctamente en cualquier situación.
+
+- ¿Qué harías distinto la próxima vez? = Definiría primero todas las reglas de validación y los criterios de aceptación antes de implementar los endpoints. Además, realizaría pruebas de cada restricción de manera incremental para detectar errores desde las primeras etapas del desarrollo.
 
 > 
 
