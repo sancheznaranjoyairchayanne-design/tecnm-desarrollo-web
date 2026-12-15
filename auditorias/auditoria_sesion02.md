@@ -13,8 +13,19 @@
 
 **Resultado esperado:** Tu CRUD de libros responderá exactamente así
 
-> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
-
+> ==============================================================================
+VERIFICACIÓN DEL RESULTADO · 8 casos · app.py
+==============================================================================
+✅ 01. La colección inicia vacía
+✅ 02. POST crea el libro con id 1
+✅ 03. GET lista el libro creado
+✅ 04. GET por id encuentra el libro
+✅ 05. PUT reemplaza el libro
+✅ 06. DELETE elimina el libro
+✅ 07. El libro eliminado ya no existe
+✅ 08. PATCH no está implementado: 405, no 404
+------------------------------------------------------------------------------
+RESULTADO: 8/8 casos correctos. ¡Resultado logrado!
 ```text
 Resultado obtenido: Se ejecutaron satisfactoriamente todas las pruebas de verificación proporcionadas en el cuaderno. La API permitió crear, consultar, actualizar y eliminar libros utilizando almacenamiento en memoria y devolviendo los códigos HTTP esperados.
 
@@ -34,14 +45,14 @@ Resultado obtenido: Se ejecutaron satisfactoriamente todas las pruebas de verifi
 
 ## 2. Criterios de aceptación
 
-- [si ] La colección inicia vacía → HTTP 200
-- [ si] POST crea el libro con id 1 → HTTP 201
-- [si ] GET lista el libro creado → HTTP 200
-- [si ] GET por id encuentra el libro → HTTP 200
-- [si ] PUT reemplaza el libro → HTTP 200
-- [si ] DELETE elimina el libro → HTTP 204
-- [si ] El libro eliminado ya no existe → HTTP 404
-- [si ] PATCH no está implementado: 405, no 404 → HTTP 405
+- [X] La colección inicia vacía → HTTP 200
+- [X] POST crea el libro con id 1 → HTTP 201
+- [X] GET lista el libro creado → HTTP 200
+- [X] GET por id encuentra el libro → HTTP 200
+- [X] PUT reemplaza el libro → HTTP 200
+- [X] DELETE elimina el libro → HTTP 204
+- [X] El libro eliminado ya no existe → HTTP 404
+- [X] PATCH no está implementado: 405, no 404 → HTTP 405
 
 ## 3. Mi contrato C-R-E-O
 
@@ -100,7 +111,19 @@ Definiría primero el contrato de la API y los códigos de respuesta antes de co
 ## 6. Evidencia
 
 - **Commit:** [auditorias]
-- **Cuaderno ejecutado:** [(https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/edit/main/auditorias/auditoria_sesion02.md)]
+- **Cuaderno ejecutado:** ==============================================================================
+VERIFICACIÓN DEL RESULTADO · 8 casos · app.py
+==============================================================================
+✅ 01. La colección inicia vacía
+✅ 02. POST crea el libro con id 1
+✅ 03. GET lista el libro creado
+✅ 04. GET por id encuentra el libro
+✅ 05. PUT reemplaza el libro
+✅ 06. DELETE elimina el libro
+✅ 07. El libro eliminado ya no existe
+✅ 08. PATCH no está implementado: 405, no 404
+------------------------------------------------------------------------------
+RESULTADO: 8/8 casos correctos. ¡Resultado logrado!
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion02.html
 
 ---
