@@ -130,7 +130,7 @@ Aprendí la importancia de respetar el contrato de la API, ya que pequeñas dife
 
 ## 6. Evidencia
 
-- **Commit:** [[enlace al commit](https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/auditorias/auditoria_sesion04.md)]
+- **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion04/sesion04_laboratorio.ipynb]
 - **Cuaderno ejecutado:** [==============================================================================
 VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
 ==============================================================================
