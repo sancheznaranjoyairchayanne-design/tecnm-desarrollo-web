@@ -129,7 +129,7 @@ Diseñaría primero las especificaciones y contratos de la API antes de implemen
 
 ## 6. Evidencia
 
-- **Commit:** [tecnm-desarrollo-web]
+- **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion01/sesion01_laboratorio.ipynb]
 - **Cuaderno ejecutado:** VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
 ==============================================================================
 ✅ 01. El servidor está vivo y responde JSON
