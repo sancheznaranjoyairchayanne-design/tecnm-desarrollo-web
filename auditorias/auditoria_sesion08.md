@@ -1,11 +1,11 @@
 # Bitácora de la Sesión 08 — Respuestas Semánticas y Excepciones HTTP Personalizadas
 
-Materia: Desarrollo de Aplicaciones Web (DAB-2201)
-Docente Titular: MCC. Iván Márquez Larios (ijmarquezl)
-Estudiante: [O. Yahir Sanchez Santoyo]
-Matrícula: [23531082]
-Track: [Python/FastAPI | PHP 8+]
-Fecha: [15/12/2026]
+**Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
+**Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+**Estudiante:** [O. Yahir Sanchez Santoyo]  
+**Matrícula:** [23531082]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [15/12/2026]
 
 
 
