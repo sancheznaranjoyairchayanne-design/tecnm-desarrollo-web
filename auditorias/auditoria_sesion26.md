@@ -2,10 +2,10 @@
 
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Nombre completo]  
-**Matrícula:** [Número de control]  
+**Estudiante:** [O. Yahir Sanchez Santoyo]  
+**Matrícula:** [23531082]  
 **Track:** [Python/FastAPI | PHP 8+]  
-**Fecha:** [DD/MM/AAAA]
+**Fecha:** [15/12/2026]
 
 ---
 
