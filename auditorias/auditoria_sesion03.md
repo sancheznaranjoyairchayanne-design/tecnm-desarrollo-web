@@ -136,7 +136,7 @@ Aprendí la diferencia entre la validación del contenido enviado por el cliente
 
 ## 6. Evidencia
 
-- **Commit:** [auditorias]
+- **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion03/sesion03_laboratorio.ipynb]
 - **Cuaderno ejecutado:==============================================================================
 VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
 ==============================================================================
