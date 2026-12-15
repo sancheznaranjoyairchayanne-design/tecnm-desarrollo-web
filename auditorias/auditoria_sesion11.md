@@ -68,4 +68,4 @@
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion11.html
 
 ---
-**Firma digital:** [Usuario de GitHub]
+**Firma digital:** [sancheznaranjoyairchayanne-design]
