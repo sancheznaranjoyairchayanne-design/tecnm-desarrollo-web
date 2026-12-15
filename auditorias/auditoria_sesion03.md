@@ -13,7 +13,15 @@
 
 **Resultado esperado:** Tu API negociará el formato exactamente así
 
-> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+> ==============================================================================
+VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
+==============================================================================
+✅ 01. POST válido en JSON
+✅ 02. POST en texto plano se rechaza con 415
+✅ 03. GET que pide XML se rechaza con 406
+✅ 04. GET que acepta JSON responde 200
+------------------------------------------------------------------------------
+RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 
 ```text
 [La API debe validar correctamente los encabezados HTTP relacionados con la negociación de contenido y responder con los códigos de estado apropiados según el tipo de contenido enviado o solicitado por el cliente.
@@ -24,10 +32,10 @@ La implementación validó correctamente los encabezados Content-Type y Accept. 
 
 ## 2. Criterios de aceptación
 
-- [si ] POST válido en JSON → HTTP 201
-- [ si] POST en texto plano se rechaza con 415 → HTTP 415
-- [si ] GET que pide XML se rechaza con 406 → HTTP 406
-- [ si] GET que acepta JSON responde 200 → HTTP 200
+- [X] POST válido en JSON → HTTP 201
+- [X] POST en texto plano se rechaza con 415 → HTTP 415
+- [X] GET que pide XML se rechaza con 406 → HTTP 406
+- [X] GET que acepta JSON responde 200 → HTTP 200
 
 ## 3. Mi contrato C-R-E-O
 
@@ -129,7 +137,15 @@ Aprendí la diferencia entre la validación del contenido enviado por el cliente
 ## 6. Evidencia
 
 - **Commit:** [auditorias]
-- **Cuaderno ejecutado:** (https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/edit/main/auditorias/auditoria_sesion03.md)
+- **Cuaderno ejecutado:==============================================================================
+VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
+==============================================================================
+✅ 01. POST válido en JSON
+✅ 02. POST en texto plano se rechaza con 415
+✅ 03. GET que pide XML se rechaza con 406
+✅ 04. GET que acepta JSON responde 200
+------------------------------------------------------------------------------
+RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
   <img width="626" height="167" alt="image" src="https://github.com/user-attachments/assets/19ca703f-8363-4f49-a899-35df66c35f52" />
 
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion03.html
