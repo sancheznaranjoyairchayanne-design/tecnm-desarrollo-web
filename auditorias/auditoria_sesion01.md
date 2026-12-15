@@ -33,10 +33,10 @@ La aplicación se ejecutó correctamente y respondió a todas las pruebas de val
 
 ## 2. Criterios de aceptación
 
-- [si ] El servidor está vivo y responde JSON → HTTP 200
-- [si ] El eco devuelve el mensaje recibido → HTTP 200
-- [ si] Un JSON roto no tumba el servidor → HTTP 422
-- [ si] El método incorrecto se rechaza con 405 → HTTP 405
+- [X] El servidor está vivo y responde JSON → HTTP 200
+- [X] El eco devuelve el mensaje recibido → HTTP 200
+- [X] Un JSON roto no tumba el servidor → HTTP 422
+- [X] El método incorrecto se rechaza con 405 → HTTP 405
 
 ## 3. Mi contrato C-R-E-O
 
@@ -124,8 +124,14 @@ Diseñaría primero las especificaciones y contratos de la API antes de implemen
 ## 6. Evidencia
 
 - **Commit:** [tecnm-desarrollo-web]
-- **Cuaderno ejecutado:** [<img width="585" height="160" alt="image" src="https://github.com/user-attachments/assets/a246f090-9707-492f-b7c5-09e38c11a09d" />
-)]
+- **Cuaderno ejecutado:** VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
+==============================================================================
+✅ 01. El servidor está vivo y responde JSON
+✅ 02. El eco devuelve el mensaje recibido
+✅ 03. Un JSON roto no tumba el servidor
+✅ 04. El método incorrecto se rechaza con 405
+------------------------------------------------------------------------------
+RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 - **Presentación:** (https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/plantillas/auditoria_sesion01.md)
 
 ---
