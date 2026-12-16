@@ -137,14 +137,7 @@ Aprendí la diferencia entre la validación del contenido enviado por el cliente
 ## 6. Evidencia
 
 - **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion03/sesion03_laboratorio.ipynb]
-- **Cuaderno ejecutado:==============================================================================
-VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
-==============================================================================
-✅ 01. POST válido en JSON
-✅ 02. POST en texto plano se rechaza con 415
-✅ 03. GET que pide XML se rechaza con 406
-✅ 04. GET que acepta JSON responde 200
-------------------------------------------------------------------------------
+- **Cuaderno ejecutado:https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/edit/main/auditorias/auditoria_sesion03.md
 RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
   <img width="626" height="167" alt="image" src="https://github.com/user-attachments/assets/19ca703f-8363-4f49-a899-35df66c35f52" />
 
