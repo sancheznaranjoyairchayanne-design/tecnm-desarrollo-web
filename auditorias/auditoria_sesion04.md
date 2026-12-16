@@ -131,16 +131,7 @@ Aprendí la importancia de respetar el contrato de la API, ya que pequeñas dife
 ## 6. Evidencia
 
 - **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion04/sesion04_laboratorio.ipynb]
-- **Cuaderno ejecutado:** [==============================================================================
-VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
-==============================================================================
-✅ 01. Libros del autor 1
-✅ 02. Filtro por género y límite
-✅ 03. Un autor inexistente produce 404
-✅ 04. La colección completa de libros
-------------------------------------------------------------------------------
-RESULTADO: 4/4 casos correctos. ¡Resultado logrado!]
-- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion04.html
+- **Cuaderno ejecutado:https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion04/sesion04_laboratorio.ipynb
 
----
+
 **Firma digital:** [sancheznaranjoyairchayanne-design]
