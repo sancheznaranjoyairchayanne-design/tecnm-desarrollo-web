@@ -16,7 +16,32 @@
 > Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
 
 ```text
-[Pega aquí la salida de la verificación]
+[==============================================================================
+VERIFICACIÓN DEL RESULTADO · 3 casos · app.py
+==============================================================================
+✅ 01. Los autores llegan con sus libros
+✅ 02. Un autor concreto trae sus libros
+✅ 03. El listado de libros sigue disponible
+------------------------------------------------------------------------------
+RESULTADO: 3/3 casos correctos. ¡Resultado logrado!
+
+from verificar import revisar_archivo, resumen
+
+resultados = []
+
+resultados.append(
+    revisar_archivo(
+        "app.py",
+        regex=["selectinload|joinedload"],
+        descripcion="Se usa carga ansiosa"
+    )
+)
+
+resumen(resultados)
+     
+✅ Se usa carga ansiosa
+------------------------------------------------------------------------------
+RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!]
 ```
 
 ## 2. Criterios de aceptación
