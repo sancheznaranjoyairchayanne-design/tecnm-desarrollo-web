@@ -130,14 +130,7 @@ Diseñaría primero las especificaciones y contratos de la API antes de implemen
 ## 6. Evidencia
 
 - **Commit:** [https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion01/sesion01_laboratorio.ipynb]
-- **Cuaderno ejecutado:** VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
-==============================================================================
-✅ 01. El servidor está vivo y responde JSON
-✅ 02. El eco devuelve el mensaje recibido
-✅ 03. Un JSON roto no tumba el servidor
-✅ 04. El método incorrecto se rechaza con 405
-------------------------------------------------------------------------------
-RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
+- **Cuaderno ejecutado:(https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/laboratorios/sesion01/sesion01_laboratorio.ipynb)
 - **Presentación:** (https://github.com/sancheznaranjoyairchayanne-design/tecnm-desarrollo-web/blob/main/plantillas/auditoria_sesion01.md)
 
 ---
